@@ -1,0 +1,20 @@
+pilz_planning:
+  planner_configs:
+    LIN:
+      type: "pilz_industrial_motion_planner::CommandPlanner"
+      params:
+        plan_approach: "LIN"
+    PTP:
+      type: "pilz_industrial_motion_planner::CommandPlanner"
+      params:
+        plan_approach: "PTP"
+    CIRC:
+      type: "pilz_industrial_motion_planner::CommandPlanner"
+      params:
+        plan_approach: "CIRC"
+
+planning_scene_monitor:
+  publish_planning_scene: true
+  publish_geometry_updates: true
+  publish_state_updates: true
+  publish_transforms_updates: true

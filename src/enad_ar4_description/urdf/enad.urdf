@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="new4">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.089586754973633 0.30699982537708 0.0243365494980809"
+        rpy="0 0 0" />
+      <mass
+        value="4.75447923891312" />
+      <inertia
+        ixx="0.0722266902090057"
+        ixy="-8.92709977701335E-09"
+        ixz="2.84224182414538E-07"
+        iyy="0.00348895324284377"
+        iyz="2.28275927667248E-06"
+        izz="0.0745382029053125" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://new4/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://new4/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="1">
+    <inertial>
+      <origin
+        xyz="0.324056335078499 -0.0348821439477346 0.0454970720111851"
+        rpy="0 0 0" />
+      <mass
+        value="4.10354695283284" />
+      <inertia
+        ixx="0.022867607245242"
+        ixy="-0.00239263805772045"
+        ixz="-1.60560487744905E-06"
+        iyy="0.00683435475025368"
+        iyz="-8.83492076441853E-06"
+        izz="0.029299046136078" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://new4/meshes/1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://new4/meshes/1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="1"
+    type="prismatic">
+    <origin
+      xyz="-0.09525 0.49404 0.047089"
+      rpy="0 0 -1.4248" />
+    <parent
+      link="base_link" />
+    <child
+      link="1" />
+    <axis
+      xyz="-0.98936 0.14547 0" />
+    <limit
+      lower="0"
+      upper="50"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="2">
+    <inertial>
+      <origin
+        xyz="0.0150880783290409 0.0277555498657296 0.0972138940460342"
+        rpy="0 0 0" />
+      <mass
+        value="1.78140766224669" />
+      <inertia
+        ixx="0.00173674195509335"
+        ixy="-0.000263155044946522"
+        ixz="-6.77448845752314E-05"
+        iyy="0.00167742854278222"
+        iyz="-6.96065151757505E-05"
+        izz="0.00144287201345116" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://new4/meshes/2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://new4/meshes/2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="2"
+    type="revolute">
+    <origin
+      xyz="0.31783 -0.090368 0.045512"
+      rpy="0 0 0" />
+    <parent
+      link="1" />
+    <child
+      link="2" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0"
+      upper="50"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="3">
+    <inertial>
+      <origin
+        xyz="-0.0425722981944209 -0.0843311550788299 0.0876096022589845"
+        rpy="0 0 0" />
+      <mass
+        value="0.919469381836824" />
+      <inertia
+        ixx="0.00479947974099729"
+        ixy="-0.00153202868250284"
+        ixz="0.00179406851921505"
+        iyy="0.00433628816280299"
+        iyz="0.0020856468209873"
+        izz="0.00320215378101313" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://new4/meshes/3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://new4/meshes/3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="3"
+    type="revolute">
+    <origin
+      xyz="-0.010398 0.093643 0.16414"
+      rpy="0 0 0" />
+    <parent
+      link="2" />
+    <child
+      link="3" />
+    <axis
+      xyz="-0.75811 0.65213 0" />
+    <limit
+      lower="0"
+      upper="50"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="4">
+    <inertial>
+      <origin
+        xyz="0.0296576596425383 -0.0367323626387403 -0.0125306526147905"
+        rpy="0 0 0" />
+      <mass
+        value="0.235316801298008" />
+      <inertia
+        ixx="0.000100971818222887"
+        ixy="1.04644091165465E-05"
+        ixz="-6.22916102798079E-06"
+        iyy="0.000106188110430082"
+        iyz="6.99551855389707E-07"
+        izz="8.73986767201508E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://new4/meshes/4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://new4/meshes/4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="4"
+    type="revolute">
+    <origin
+      xyz="-0.12939 -0.17342 0.20871"
+      rpy="0 0 0" />
+    <parent
+      link="3" />
+    <child
+      link="4" />
+    <axis
+      xyz="-0.75811 0.65213 0" />
+    <limit
+      lower="0"
+      upper="50"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="5">
+    <inertial>
+      <origin
+        xyz="-0.00909680338990293 -0.0175555361574489 -0.142741600231288"
+        rpy="0 0 0" />
+      <mass
+        value="0.828828123928483" />
+      <inertia
+        ixx="0.00109873105848813"
+        ixy="-5.28299617137251E-05"
+        ixz="-6.25344341442225E-05"
+        iyy="0.00115332296212054"
+        iyz="-8.17921428520469E-05"
+        izz="0.000264875559663568" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://new4/meshes/5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://new4/meshes/5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="5"
+    type="revolute">
+    <origin
+      xyz="0.044502 -0.032145 0.033288"
+      rpy="0 0 0" />
+    <parent
+      link="4" />
+    <child
+      link="5" />
+    <axis
+      xyz="0.080298 0.093348 0.99239" />
+    <limit
+      lower="0"
+      upper="50"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="6">
+    <inertial>
+      <origin
+        xyz="0.0281216356285972 -0.0505419729178781 0.00275592126776805"
+        rpy="0 0 0" />
+      <mass
+        value="0.0960089159895952" />
+      <inertia
+        ixx="3.06783971065377E-05"
+        ixy="3.64237127689736E-06"
+        ixz="3.32434738184113E-06"
+        iyy="2.62926489316684E-05"
+        iyz="2.08561408015512E-06"
+        izz="3.06490111948201E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://new4/meshes/6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://new4/meshes/6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="6"
+    type="revolute">
+    <origin
+      xyz="-0.041408 0.013134 -0.25986"
+      rpy="0 0 0" />
+    <parent
+      link="5" />
+    <child
+      link="6" />
+    <axis
+      xyz="-0.48102 0.87563 -0.043444" />
+    <limit
+      lower="0"
+      upper="50"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="7">
+    <inertial>
+      <origin
+        xyz="-0.0497177247750793 -0.0295155814403587 -0.0444131036707172"
+        rpy="0 0 0" />
+      <mass
+        value="0.302415314013792" />
+      <inertia
+        ixx="0.000357168150666965"
+        ixy="-0.000166727675807264"
+        ixz="-0.00025088073018851"
+        iyy="0.000539033388805889"
+        iyz="-0.000148938768523875"
+        izz="0.000413900418529643" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://new4/meshes/7.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://new4/meshes/7.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="7"
+    type="revolute">
+    <origin
+      xyz="0.030156 -0.03357 0.0098169"
+      rpy="0 0 0" />
+    <parent
+      link="6" />
+    <child
+      link="7" />
+    <axis
+      xyz="0.68193 0.40483 0.60917" />
+    <limit
+      lower="0"
+      upper="50"
+      effort="0"
+      velocity="0" />
+  </joint>
+</robot>
